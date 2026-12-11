@@ -1,5 +1,4 @@
-###Complaint & Helpdesk Ticket System
-
+# Complaint & Helpdesk Ticket System
 A complete MERN stack web application for customer complaint submission, real-time ticket tracking, department assignment, and support SLA performance analytics.
 
 Developed for **Assignment 6 (Web Development)**.
