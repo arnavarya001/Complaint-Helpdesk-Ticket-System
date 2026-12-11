@@ -1,4 +1,4 @@
-# PS08 — Complaint & Helpdesk Ticket System
+Complaint & Helpdesk Ticket System
 
 A complete MERN stack web application for customer complaint submission, real-time ticket tracking, department assignment, and support SLA performance analytics.
 
@@ -290,8 +290,4 @@ Assignment-6/
 
 ---
 
-## 10. Student Information
-- **Name**: Arnav Arya
-- **Assignment**: Assignment 6 — Individual MERN Project
-- **Problem Statement**: PS08 — Complaint & Helpdesk Ticket System
-- **Deadline**: October 21, 2026
+
